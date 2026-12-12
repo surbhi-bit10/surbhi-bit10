@@ -1,131 +1,166 @@
-# 👋 Hi, I'm Surbhi Shukla
+<div align="center">
 
+<!-- Hero Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=210&section=header&text=Surbhi%20Shukla&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Science%20Graduate%20%7C%20Data%20Analytics%20%E2%80%A2%20Python%20%E2%80%A2%20AI%20%26%20ML%20%E2%80%A2%20Business%20Intelligence&descSize=16&descAlignY=62&descColor=BAE6FD" width="100%" alt="Surbhi Shukla Header Banner" />
 
+<!-- Animated Typing Headline -->
+<a href="https://github.com/surbhi-bit10">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Aspiring+Data+Analyst;Python+Developer;AI%2FML+Enthusiast;Data-Driven+Problem+Solver" alt="Typing SVG" />
+</a>
 
-**B.Tech Student  ·  Data Science & ML Enthusiast  ·  Python Developer**
+<br />
 
-*Building data-driven solutions · Turning numbers into insights*
+[![GitHub](https://img.shields.io/badge/GitHub-surbhi--bit10-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/surbhi-bit10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/surbhi-shukla-105545267/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0E7490?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://robot-genie-website.vercel.app)
 
-[![Data Science](https://img.shields.io/badge/Data%20Science-534AB7?style=for-the-badge&logo=python&logoColor=white)](#)
-[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-1D9E75?style=for-the-badge&logo=tensorflow&logoColor=white)](#)
-[![Python Developer](https://img.shields.io/badge/Python%20Developer-185FA5?style=for-the-badge&logo=python&logoColor=white)](#)
-
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surbhi-shukla-105545267/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/surbhi-bit10)
-
-
-
----
-
-## 👩‍💻 About Me
-
-B.Tech student passionate about **Data Science, Machine Learning, and AI-powered applications**. I work across the full data pipeline — from raw data wrangling and exploratory analysis to building predictive models and deploying interactive dashboards via Streamlit and FastAPI. Focused on clean, reproducible code and real-world impact.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-**Languages & Data**
+I am a **Computer Science Graduate** passionate about transforming structured data into clear business decisions and intelligent applications. My core focus spans **Data Analytics, Python Development, Artificial Intelligence, Machine Learning, and Business Intelligence**.
 
-![Python](https://img.shields.io/badge/Python-1e3a4f?style=flat-square&logo=python&logoColor=85B7EB)
-![SQL](https://img.shields.io/badge/SQL-3d2a00?style=flat-square&logo=postgresql&logoColor=FAC775)
-![Pandas](https://img.shields.io/badge/Pandas-1e1045?style=flat-square&logo=pandas&logoColor=AFA9EC)
-![NumPy](https://img.shields.io/badge/NumPy-1e3a4f?style=flat-square&logo=numpy&logoColor=85B7EB)
-![Excel](https://img.shields.io/badge/Excel-083d2e?style=flat-square&logo=microsoftexcel&logoColor=5DCAA5)
-
-**Machine Learning & AI**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-3d1e00?style=flat-square&logo=tensorflow&logoColor=F0997B)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-3d2a00?style=flat-square&logo=scikitlearn&logoColor=FAC775)
-![Keras](https://img.shields.io/badge/Keras-2d2250?style=flat-square&logo=keras&logoColor=AFA9EC)
-![OpenCV](https://img.shields.io/badge/OpenCV-083d2e?style=flat-square&logo=opencv&logoColor=5DCAA5)
-
-**Web & APIs**
-
-![Flask](https://img.shields.io/badge/Flask-083d2e?style=flat-square&logo=flask&logoColor=5DCAA5)
-![Streamlit](https://img.shields.io/badge/Streamlit-2d2250?style=flat-square&logo=streamlit&logoColor=AFA9EC)
-![FastAPI](https://img.shields.io/badge/FastAPI-083d2e?style=flat-square&logo=fastapi&logoColor=5DCAA5)
-
-**Data Visualization & BI**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-3d2a00?style=flat-square&logo=powerbi&logoColor=FAC775)
-![Tableau](https://img.shields.io/badge/Tableau-3d1e00?style=flat-square&logo=tableau&logoColor=F0997B)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1e1045?style=flat-square&logo=python&logoColor=AFA9EC)
-![Seaborn](https://img.shields.io/badge/Seaborn-2d2250?style=flat-square&logo=python&logoColor=AFA9EC)
-![Plotly](https://img.shields.io/badge/Plotly-083d2e?style=flat-square&logo=plotly&logoColor=5DCAA5)
-
-**Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-3d1e00?style=flat-square&logo=mysql&logoColor=F0997B)
-![MongoDB](https://img.shields.io/badge/MongoDB-083d2e?style=flat-square&logo=mongodb&logoColor=5DCAA5)
-![Git](https://img.shields.io/badge/Git-3d1e00?style=flat-square&logo=git&logoColor=F0997B)
-![Jupyter](https://img.shields.io/badge/Jupyter-3d2a00?style=flat-square&logo=jupyter&logoColor=FAC775)
-![VS Code](https://img.shields.io/badge/VS%20Code-1e3a4f?style=flat-square&logo=visualstudiocode&logoColor=85B7EB)
+- **Target Roles:** Data Analyst • Business Analyst • Python Developer • AI/ML Engineer
+- **Core Workflow:** Data cleaning & SQL querying → Exploratory Data Analysis (EDA) → Predictive modeling with Scikit-learn → Interactive dashboards via Power BI, Streamlit & FastAPI
+- **Mindset:** Clean, reproducible code, honest metric evaluation, and business-aligned storytelling
 
 ---
 
-## 🚀 Projects
+## Technical Skills
 
-### 🔍 Churn-Watch — Customer Churn Prediction
-**Code →** https://github.com/surbhi-bit10/Churn-Watch
+<div align="center">
 
-Customer churn prediction pipeline — data cleaning, EDA, SQL-driven pattern detection, and model evaluation to identify at-risk customers.
+**Core Technology Stack**
 
-`Python` `SQL` `Scikit-learn` `Pandas` `EDA`
+<img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,sklearn,git,github,vscode&theme=dark" alt="Skill Icons" />
 
----
+</div>
 
-### 📅 Event Management Website
-**Code →** https://github.com/surbhi-bit10/Event-Management-Website
+<br />
 
-Full-featured event listing platform with dynamic UI, registration flow, and responsive layout.
-
-`HTML` `CSS` `JavaScript`
-
----
-
-### 📋 Contact Management System
-**Code →** https://github.com/surbhi-bit10/Contact-Management-System
-
-CLI-based contact manager built in C++ with CRUD operations, file persistence, and search/filter functionality.
-
-`C++` `OOP` `File I/O`
+| Category | Technologies & Capabilities |
+| :--- | :--- |
+| **Programming** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=databricks&logoColor=818CF8) ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=38BDF8) ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=A855F7) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=38BDF8) |
+| **Data Analytics & BI** | ![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=powerbi&logoColor=38BDF8) ![Excel](https://img.shields.io/badge/Excel-0F172A?style=flat-square&logo=microsoftexcel&logoColor=22D3EE) ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=818CF8) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=38BDF8) ![EDA](https://img.shields.io/badge/Data%20Cleaning%20%26%20EDA-0F172A?style=flat-square&logoColor=A855F7) ![Visualization](https://img.shields.io/badge/Data%20Visualization-0F172A?style=flat-square&logoColor=22D3EE) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8) |
+| **AI & Machine Learning** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=38BDF8) ![ML](https://img.shields.io/badge/Machine%20Learning-0F172A?style=flat-square&logoColor=818CF8) ![Predictive](https://img.shields.io/badge/Predictive%20Analytics-0F172A?style=flat-square&logoColor=A855F7) ![Anomaly](https://img.shields.io/badge/Anomaly%20Detection-0F172A?style=flat-square&logoColor=22D3EE) |
+| **Development & Tools** | ![Streamlit](https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=38BDF8) ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=22D3EE) ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=818CF8) ![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=A855F7) |
 
 ---
 
-### ✅ Team Task Manager
-**Code →** https://github.com/surbhi-bit10/Team-Task-Manager
+## Featured Projects
 
-Collaborative task management app with project tracking, task assignment, status updates, and a clean dashboard UI.
-
-`HTML` `CSS` `JavaScript`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Insight360 — Customer Churn Prediction</h3>
+      <p>
+        Universal customer analytics and retention intelligence platform that profiles structured CSV/Excel datasets, runs automated EDA, trains imbalance-aware churn prediction models, scores individual customer risk, and surfaces business-ready retention recommendations and reports.
+      </p>
+      <p>
+        <b>Tech Stack:</b><br />
+        <code>Python</code> <code>Streamlit</code> <code>Pandas</code> <code>NumPy</code> <code>Scikit-learn</code> <code>Plotly</code> <code>Seaborn</code> <code>Matplotlib</code> <code>OpenPyXL</code> <code>fpdf2</code>
+      </p>
+      <p>
+        <a href="https://github.com/surbhi-bit10/CCP">
+          <img src="https://img.shields.io/badge/Repository-CCP%20(Insight360)-1E3A8A?style=flat-square&logo=github" alt="Insight360 Repo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Robot Genie — Clone Website</h3>
+      <p>
+        Responsive frontend website clone inspired by Robot Genie alongside a multi-view portfolio experience, showcasing structured page architecture, clean UI styling, responsive navigation, and interactive client-side components.
+      </p>
+      <p>
+        <b>Tech Stack:</b><br />
+        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Vercel</code>
+      </p>
+      <p>
+        <a href="https://github.com/surbhi-bit10/robot-genie-website">
+          <img src="https://img.shields.io/badge/Repository-robot--genie--website-312E81?style=flat-square&logo=github" alt="Robot Genie Repo" />
+        </a>
+        <a href="https://robot-genie-website.vercel.app">
+          <img src="https://img.shields.io/badge/Live%20Demo-Vercel-0E7490?style=flat-square&logo=vercel" alt="Live Demo" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Smoking Health Analysis</h3>
+      <p>
+        Health analytics project examining how smoking and lifestyle patterns correlate with cholesterol, blood pressure risk, and organ health—originating from an SQL, Excel, and Power BI dashboard and rebuilt into an interactive Streamlit &amp; Plotly analytics application.
+      </p>
+      <p>
+        <b>Tech Stack:</b><br />
+        <code>Python</code> <code>Streamlit</code> <code>Pandas</code> <code>NumPy</code> <code>Plotly</code> <code>SQL</code> <code>Excel</code> <code>Power BI</code>
+      </p>
+      <p>
+        <a href="https://github.com/surbhi-bit10/Smoking-health-risk-analysis">
+          <img src="https://img.shields.io/badge/Repository-Smoking--health--risk--analysis-1E3A8A?style=flat-square&logo=github" alt="Smoking Health Analysis Repo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Sentinel — Network Anomaly Detection</h3>
+      <p>
+        Real-time operational and network traffic monitoring solution designed for packet inspection, log analysis, event alerting, and automated anomaly classification on live telemetry streams.
+      </p>
+      <p>
+        <b>Tech Stack:</b><br />
+        <code>Python</code> <code>Streamlit</code> <code>PyShark</code> <code>Wireshark</code> <code>Pandas</code> <code>NumPy</code> <code>Anomaly Detection</code>
+      </p>
+      <p>
+        <a href="https://github.com/surbhi-bit10">
+          <img src="https://img.shields.io/badge/GitHub-Add%20Sentinel%20Repo%20Link-312E81?style=flat-square&logo=github" alt="Sentinel Repo Placeholder" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Analytics & Activity
 
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=surbhi-bit10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" height="175" alt="Surbhi Shukla GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surbhi-bit10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" height="175" alt="Top Languages" />
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=surbhi-bit10&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117)
+<br />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=surbhi-bit10&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117)
+<img src="https://streak-stats.demolab.com/?user=surbhi-bit10&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8&sideLabels=CBD5E1" alt="GitHub Streak" />
 
-
-
----
-
-## 📚 Currently Learning
-
-- 🧠 Deep Learning & Neural Networks
-- 💬 Natural Language Processing (NLP)
-- ⚙️ MLOps & Model Deployment
-- 🔧 Advanced Feature Engineering
-- 🤖 LLMs & Generative AI
-- ☁️ Cloud Platforms (AWS basics)
+</div>
 
 ---
 
+## Contribution Graph
 
-  Turning data into decisions, one model at a time.
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=surbhi-bit10&bg_color=0D1117&color=38BDF8&line=818CF8&point=22D3EE&area=true&area_color=1E3A8A&hide_border=true" width="100%" alt="Surbhi Shukla Contribution Graph" />
+
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Surbhi%20Shukla-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/surbhi-shukla-105545267/)
+[![GitHub](https://img.shields.io/badge/GitHub-surbhi--bit10-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/surbhi-bit10)
+[![Email](https://img.shields.io/badge/Email-your--email%40example.com-0E7490?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:your-email@example.com)
+
+<br />
+
+*Open to Data Analyst, Business Analyst, Python Developer, and AI/ML opportunities — turning complex data into clear, actionable decisions.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=100&section=footer" width="100%" alt="Footer Wave" />
+
+</div>
